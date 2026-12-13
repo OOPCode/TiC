@@ -1,0 +1,15 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+
+# Compiled executables / Nuitka build artifacts
+*.exe
+*.bin
+*.build/
+*.dist/
+*.onefile-build/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
